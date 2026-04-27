@@ -1,0 +1,163 @@
+[
+    {
+        "amount": 20.38,
+        "date": "2026-03-10",
+        "description": "Pizza Hut",
+        "category": "Food",
+        "id": "ce00dfcf-9de9-4bac-ae81-0d337c17347d"
+    },
+    {
+        "amount": 18.18,
+        "date": "2026-03-17",
+        "description": "Gym Membership",
+        "category": "Health",
+        "id": "1f39a34b-c074-49f7-9c70-104d07c4c3e6"
+    },
+    {
+        "amount": 6.85,
+        "date": "2026-03-19",
+        "description": "Movie Ticket",
+        "category": "Entertainment",
+        "id": "ad918b83-f450-40cc-8a18-9f5e94ca7515"
+    },
+    {
+        "amount": 32.65,
+        "date": "2026-03-20",
+        "description": "Petrol",
+        "category": "Travel",
+        "id": "c3981c14-99db-48b6-bad1-42fd44a39107"
+    },
+    {
+        "amount": 49.97,
+        "date": "2026-03-23",
+        "description": "Shoes",
+        "category": "Shopping",
+        "id": "d11774da-6d83-4bee-ac46-f32b6eb8aa29"
+    },
+    {
+        "amount": 25.08,
+        "date": "2026-03-24",
+        "description": "Petrol",
+        "category": "Travel",
+        "id": "0021f0c2-c47a-4b76-a67d-726a137e20b3"
+    },
+    {
+        "amount": 12.24,
+        "date": "2026-03-25",
+        "description": "Uber Ride",
+        "category": "Travel",
+        "id": "7bc87904-4962-4ba2-93a7-60f8a701ed8e"
+    },
+    {
+        "amount": 11.04,
+        "date": "2026-03-27",
+        "description": "Pizza Hut",
+        "category": "Food",
+        "id": "8868e3ba-6c9b-4f16-b9cc-532c5711b6e3"
+    },
+    {
+        "amount": 11.57,
+        "date": "2026-03-28",
+        "description": "Uber Ride",
+        "category": "Travel",
+        "id": "59dd2e7e-a121-4acd-893b-9738b84fea0e"
+    },
+    {
+        "amount": 10.88,
+        "date": "2026-03-29",
+        "description": "Gym Membership",
+        "category": "Health",
+        "id": "776cac85-28e9-416b-894b-7d18fd56db8c"
+    },
+    {
+        "amount": 11.96,
+        "date": "2026-03-30",
+        "description": "Internet",
+        "category": "Utilities",
+        "id": "b3d28084-aec5-4721-a162-c1cebcae0f77"
+    },
+    {
+        "amount": 11.45,
+        "date": "2026-04-03",
+        "description": "Uber Ride",
+        "category": "Travel",
+        "id": "f4f8292c-6fc6-49f3-b5a4-af992ab2122c"
+    },
+    {
+        "amount": 10.48,
+        "date": "2026-04-06",
+        "description": "Train Ticket",
+        "category": "Travel",
+        "id": "cdba52db-c235-4d0a-8c2a-da980d339ebe"
+    },
+    {
+        "amount": 11.85,
+        "date": "2026-04-09",
+        "description": "McDonalds",
+        "category": "Food",
+        "id": "e546f163-cd8b-400e-8a7b-cee840982205"
+    },
+    {
+        "amount": 8.84,
+        "date": "2026-04-09",
+        "description": "Train Ticket",
+        "category": "Travel",
+        "id": "a2a947c9-4698-476c-a2cb-d80374bc7c15"
+    },
+    {
+        "amount": 25.0,
+        "date": "2026-04-09",
+        "description": "D Mart",
+        "category": "Food",
+        "id": "70722ddc-6bf9-40c1-80c2-b8097e6602ac"
+    },
+    {
+        "amount": 10.0,
+        "date": "2026-04-09",
+        "description": "outing",
+        "category": "Miscellaneous",
+        "id": "a0dd9e26-2f36-4606-94d9-41d80e7e31ad"
+    },
+    {
+        "amount": 5.0,
+        "date": "2022-10-25",
+        "description": "Tuition",
+        "category": "Miscellaneous",
+        "id": "674c99d5-0a97-4693-a543-bdc89949d8e5"
+    },
+    {
+        "id": "028c3cd6-1411-4504-a723-415b6e7a26d8",
+        "amount": 25.0,
+        "date": "2026-04-09",
+        "description": "Amazon",
+        "category": "Shopping"
+    },
+    {
+        "id": "01af8e40-a55b-4e2b-96c9-2259f2a1db48",
+        "amount": 50.0,
+        "date": "2026-04-09",
+        "description": "Ebay",
+        "category": "Miscellaneous"
+    },
+    {
+        "id": "fee04f47-9cdd-4588-98dd-77b652a63164",
+        "amount": 170.0,
+        "date": "2026-04-09",
+        "description": "walmart",
+        "category": "Food"
+    },
+    {
+        "id": "48ffd999-fa12-4f9f-9719-e2caffe3bc96",
+        "amount": 50.0,
+        "date": "2026-04-09",
+        "description": "Domino's",
+        "category": "Miscellaneous"
+    },
+    {
+        "id": "75a42218-ce6a-45fe-a3d7-e08f3c57d4fc",
+        "amount": 12.0,
+        "date": "2026-04-09",
+        "description": "mc donald's",
+        "category": "Miscellaneous"
+    }
+]
